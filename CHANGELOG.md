@@ -2,6 +2,11 @@
 
 All notable changes to gh-fleet are documented here.
 
+## [Unreleased]
+
+### Fixed
+- Canonical goreleaser config and Makefile now build with `CGO_ENABLED=0`, producing static binaries that avoid GLIBC version errors on older Linux systems (e.g., Codespaces)
+
 ## [0.3.1] — 2026-04-29
 
 ### Changed
