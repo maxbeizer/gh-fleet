@@ -4,8 +4,18 @@ All notable changes to gh-fleet are documented here.
 
 ## [Unreleased]
 
+### Added
+- Catalog lists archived extensions in a separate "Archived" section instead of dropping them
+
+### Changed
+- Excluded `gh-fleet` and `gh-extension-template` from the fleet; `gh-ghostty` is no longer excluded, so it appears in the catalog's Archived section
+- Catalog descriptions are truncated at a word boundary and never inside a character
+- Catalog is not rewritten when only the footer date would change
+
 ### Fixed
 - Canonical goreleaser config and Makefile now build with `CGO_ENABLED=0`, producing static binaries that avoid GLIBC version errors on older Linux systems (e.g., Codespaces)
+- `fleet catalog` fails when the configured header file cannot be read, instead of writing a README without it
+- Catalog strips `|` and newlines from descriptions so they cannot break the table
 
 ## [0.3.1] — 2026-04-29
 
