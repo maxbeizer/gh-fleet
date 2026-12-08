@@ -2,7 +2,7 @@ owner = "maxbeizer"
 
 [discovery]
 auto = true
-exclude = ["gh-aw-trial", "gh-combine-dependabot-prs", "gh-ghostty"]
+exclude = ["gh-aw-trial", "gh-combine-dependabot-prs", "gh-extension-template", "gh-fleet"]
 
 [[sync.files]]
 canon = "canon/copilot-instructions.md"
